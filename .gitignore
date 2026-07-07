@@ -1,0 +1,13 @@
+bags/
+*.mcap
+__pycache__/
+.pytest_cache/
+*results*
+native_captures
+
+# Keep only the Linux native Insight9 shared library from the vendor SDK.
+third_party/insight-view/.git/
+third_party/insight-view/**
+!third_party/insight-view/Insight-View-Linux/
+!third_party/insight-view/Insight-View-Linux/lib/
+!third_party/insight-view/Insight-View-Linux/lib/libinsight9.so

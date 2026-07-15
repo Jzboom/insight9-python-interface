@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=71", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insight9-python-interface"
+version = "0.1.0"
+description = "Python interface for the Looper Robotics Insight9 native Linux SDK"
+requires-python = ">=3.10"
+
+[project.scripts]
+insight9-check-env = "check_insight9_native_env:main"
+
+[tool.setuptools]
+package-dir = {"" = "scripts"}
+py-modules = [
+    "check_insight9_native_env",
+    "insight9_native",
+    "insight9_umi_camera",
+]

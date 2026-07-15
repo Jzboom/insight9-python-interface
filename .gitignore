@@ -1,6 +1,7 @@
 bags/
 *.mcap
 __pycache__/
+*.egg-info/
 .pytest_cache/
 *results*
 native_captures
